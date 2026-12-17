@@ -80,9 +80,13 @@ I am open to professional opportunities, collaborations, software development pr
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saviztechnology)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thobiasmabula@yahoo.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thobiasmabula376@yahoo.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/255628544932)
+
+**Email:** thobiasmabula376@yahoo.com
+
+**WhatsApp:** +255 628 544 932
 
 **Location:** Moshi, Kilimanjaro, Tanzania.
 
