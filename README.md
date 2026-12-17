@@ -65,3 +65,13 @@ Moshi, Kilimanjaro, Tanzania.
 I am open to professional opportunities, collaborations, software development projects, and IT/networking opportunities.
 
 **Building technology. Solving problems. Creating digital solutions.**
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saviztechnology&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saviztechnology&layout=compact&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=saviztechnology&theme=tokyonight)
