@@ -75,3 +75,15 @@ I am open to professional opportunities, collaborations, software development pr
 ## 🔥 Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=saviztechnology&theme=tokyonight)
+
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saviztechnology)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thobiasmabula@yahoo.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+
+**Location:** Moshi, Kilimanjaro, Tanzania.
+
+**Open to:** IT Support, Network Administration, IT Infrastructure, Full-Stack Development, and Software Development opportunities.
